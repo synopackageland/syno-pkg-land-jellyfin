@@ -1,5 +1,23 @@
 # Validation scope
 
+## 12.4-0013 — CLI 0.54.17 rebuild
+
+The x86_64 package builds with CLI 0.54.17 and its templates dependency
+0.44.2. It keeps Jellyfin 12.4, the official image digest, the SDK/App 0.53.25
+pin, and the wrapper templates 0.41.5 pin. The generated install wizard
+renders shared-folder names on DSM 7.2.1 and handles empty or failed lists.
+
+Check, build and inspect pass. Inspection reports no findings or DSM errors
+and retains the `video-driver` resource warning. The packaging and decoded
+SPK pass the public content scan. See the [rebuild record](../wizard-share-rebuild.json)
+for the artifact checksum and validation details.
+
+The CLI reports that upgrades require reapproval because it lists five DSM
+resource registrations as removed. Direct comparison with the released
+12.4-0012 SPK shows byte-identical `conf/resource` and `conf/privilege`.
+Approval retention on DSM remains unverified. This rebuild has no unit test
+or device acceptance results.
+
 ## 12.4-0012 — CLI 0.53.16 rebuild
 
 Published CLI 0.53.16 (range ~0.53.16, locked 0.53.16) replaces 0.52.16; it

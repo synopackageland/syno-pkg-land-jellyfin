@@ -1,16 +1,16 @@
 {
   "tag": "v12.4",
   "commit": "83d0d0e7f76e23e2e085c8ff67d28b772d35967d",
-  "build": 12,
+  "build": 13,
   "changelog": {
-    "en": "Improve installation reliability in Package Center",
-    "zh-TW": "提升在套件中心安裝的穩定性",
-    "zh-CN": "提升在套件中心安装的稳定性",
-    "ja": "パッケージセンターでのインストールの安定性を向上",
-    "ko": "패키지 센터에서의 설치 안정성 향상",
-    "de": "Zuverlässigkeit der Installation im Paket-Zentrum verbessern",
-    "fr": "Améliorer la fiabilité de l’installation dans le Centre de paquets",
-    "es": "Mejorar la fiabilidad de la instalación en el Centro de paquetes",
-    "it": "Migliorare l’affidabilità dell’installazione nel Centro pacchetti"
+    "en": "Fix the blank shared-folder list in the install wizard on DSM 7.2.1",
+    "zh-TW": "修正 DSM 7.2.1 安裝精靈的共用資料夾清單空白問題",
+    "zh-CN": "修复 DSM 7.2.1 安装向导中的共享文件夹列表为空的问题",
+    "ja": "DSM 7.2.1 のインストールウィザードで共有フォルダー一覧が空になる問題を修正",
+    "ko": "DSM 7.2.1 설치 마법사에서 공유 폴더 목록이 비어 있는 문제 수정",
+    "de": "Leere Liste der freigegebenen Ordner im Installationsassistenten unter DSM 7.2.1 beheben",
+    "fr": "Corriger la liste vide des dossiers partagés dans l’assistant d’installation sous DSM 7.2.1",
+    "es": "Corregir la lista vacía de carpetas compartidas en el asistente de instalación en DSM 7.2.1",
+    "it": "Correggere l’elenco vuoto delle cartelle condivise nella procedura guidata di installazione su DSM 7.2.1"
   }
 }

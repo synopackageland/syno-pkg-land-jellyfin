@@ -1,5 +1,20 @@
 # Changelog
 
+## 12.4-0013
+
+- en: Fix the blank shared-folder list in the install wizard on DSM 7.2.1
+- zh-TW: 修正 DSM 7.2.1 安裝精靈的共用資料夾清單空白問題
+- zh-CN: 修复 DSM 7.2.1 安装向导中的共享文件夹列表为空的问题
+- ja: DSM 7.2.1 のインストールウィザードで共有フォルダー一覧が空になる問題を修正
+- ko: DSM 7.2.1 설치 마법사에서 공유 폴더 목록이 비어 있는 문제 수정
+- de: Leere Liste der freigegebenen Ordner im Installationsassistenten unter DSM 7.2.1 beheben
+- fr: Corriger la liste vide des dossiers partagés dans l’assistant d’installation sous DSM 7.2.1
+- es: Corregir la lista vacía de carpetas compartidas en el asistente de instalación en DSM 7.2.1
+- it: Correggere l’elenco vuoto delle cartelle condivise nella procedura guidata di installazione su DSM 7.2.1
+
+Rebuilt with CLI 0.54.17 and the pinned official Jellyfin 12.4 image.
+The legacy shared-folder dropdown now shows folder names so they can be selected.
+
 ## 12.4-0012
 
 - en: Improve installation reliability in Package Center
