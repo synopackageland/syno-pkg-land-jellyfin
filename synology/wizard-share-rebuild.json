@@ -1,0 +1,83 @@
+{
+  "package": "SynoPkgJellyfin",
+  "previousVersion": "12.4-0012",
+  "version": "12.4-0013",
+  "upstream": "12.4",
+  "cli": "0.54.17",
+  "sdk": "0.53.25",
+  "sdkChanged": false,
+  "uiChanged": false,
+  "templates": "0.41.5",
+  "cliTemplates": "0.44.2",
+  "goToolchain": "go1.26.10",
+  "architectures": [
+    "x86_64"
+  ],
+  "artifacts": [
+    {
+      "name": "SynoPkgJellyfin-12.4-0013-x86_64.spk",
+      "sha256": "b2006b21784dcc18c4e8d94ec8ad7bb4ac18811726c5172920296a716d1ec713",
+      "size": 41886208
+    }
+  ],
+  "baseline": {
+    "name": "SynoPkgJellyfin-12.4-0012-x86_64.spk",
+    "sha256": "e764b1d33eca6a14eb13a34097ca0c758e0c963cd9e8265d3cb0755ee6eb07e5"
+  },
+  "fix": "On DSM 7.2.1 the legacy install wizard shows shared-folder names and explains an empty or failed list.",
+  "validation": {
+    "check": "passed",
+    "build": "passed",
+    "inspect": {
+      "passed": true,
+      "findings": [],
+      "dsmOk": true,
+      "dsmWarnings": [
+        {
+          "code": "SPK_RESOURCE_UNKNOWN",
+          "worker": "video-driver"
+        }
+      ],
+      "signed": false
+    },
+    "render": "passed",
+    "imageLock": "The resolved OCI image metadata matches the previous release.",
+    "wizard": "Checked generated legacy dropdown markup and empty or failed list handling in all nine wizard locales.",
+    "publicScan": {
+      "status": "passed",
+      "scope": [
+        "synology/",
+        "decoded SPK members"
+      ],
+      "sourceFiles": 62,
+      "spkFiles": 119,
+      "externalDenylist": true,
+      "npmRegistry": "https://registry.npmjs.org/",
+      "reviewedMatches": [
+        "A generated UI filename in historical inspection evidence matched the generic task ID pattern."
+      ]
+    },
+    "tests": "Not run for this toolchain-only rebuild.",
+    "nasInstalls": "Not run.",
+    "liveChecks": "Not run."
+  },
+  "approvalRetention": {
+    "status": "unknown",
+    "cliStatus": "required",
+    "cliPermissions": "review-required",
+    "cliReportedRemovedResources": [
+      "/data-share",
+      "/docker-project",
+      "/port-config",
+      "/video-driver",
+      "/web-config"
+    ],
+    "rootPrograms": [],
+    "policyChanges": [],
+    "byteIdenticalFiles": [
+      "conf/resource",
+      "conf/privilege"
+    ],
+    "reason": "The CLI reports removed DSM resources while the released baseline and new SPK contain byte-identical resource and privilege files. Approval retention on DSM has not been verified."
+  }
+}
