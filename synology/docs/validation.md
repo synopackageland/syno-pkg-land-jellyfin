@@ -1,5 +1,19 @@
 # Validation scope
 
+## 12.4-0014 — CLI 0.54.20 rebuild
+
+The x86_64 SPK packages the official Jellyfin 12.4 image. The shared-folder
+step in the generated legacy install and upgrade wizards uses `activate_v2`
+across all nine locales. The generated hook gives loading, retrieval failure,
+and a completed empty result distinct messages.
+
+Package check, build, inspection against the released 12.4-0013 SPK, and
+public content scans passed. Inspection found no errors or findings and reports
+the existing `video-driver` resource warning. Both SPKs contain byte-identical
+`conf/resource` and `conf/privilege`. The CLI reports approval retention as
+unknown. Validation was artifact-only. See the [rebuild record](../wizard-share-rebuild.json)
+for the artifact checksum and exact checks.
+
 ## 12.4-0013 — CLI 0.54.17 rebuild
 
 The x86_64 package builds with CLI 0.54.17 and its templates dependency
@@ -9,8 +23,7 @@ renders shared-folder names on DSM 7.2.1 and handles empty or failed lists.
 
 Check, build and inspect pass. Inspection reports no findings or DSM errors
 and retains the `video-driver` resource warning. The packaging and decoded
-SPK pass the public content scan. See the [rebuild record](../wizard-share-rebuild.json)
-for the artifact checksum and validation details.
+SPK pass the public content scan.
 
 The CLI reports that upgrades require reapproval because it lists five DSM
 resource registrations as removed. Direct comparison with the released
