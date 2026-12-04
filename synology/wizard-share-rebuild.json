@@ -1,9 +1,9 @@
 {
   "package": "SynoPkgJellyfin",
-  "previousVersion": "12.4-0012",
-  "version": "12.4-0013",
+  "previousVersion": "12.4-0013",
+  "version": "12.4-0014",
   "upstream": "12.4",
-  "cli": "0.54.17",
+  "cli": "0.54.20",
   "sdk": "0.53.25",
   "sdkChanged": false,
   "uiChanged": false,
@@ -15,16 +15,16 @@
   ],
   "artifacts": [
     {
-      "name": "SynoPkgJellyfin-12.4-0013-x86_64.spk",
-      "sha256": "b2006b21784dcc18c4e8d94ec8ad7bb4ac18811726c5172920296a716d1ec713",
-      "size": 41886208
+      "name": "SynoPkgJellyfin-12.4-0014-x86_64.spk",
+      "sha256": "e2390c08520368fe93cfc6145df42128cd7ab6969f98a3b5b9698face4086e5c",
+      "size": 41896960
     }
   ],
   "baseline": {
-    "name": "SynoPkgJellyfin-12.4-0012-x86_64.spk",
-    "sha256": "e764b1d33eca6a14eb13a34097ca0c758e0c963cd9e8265d3cb0755ee6eb07e5"
+    "name": "SynoPkgJellyfin-12.4-0013-x86_64.spk",
+    "sha256": "b2006b21784dcc18c4e8d94ec8ad7bb4ac18811726c5172920296a716d1ec713"
   },
-  "fix": "On DSM 7.2.1 the legacy install wizard shows shared-folder names and explains an empty or failed list.",
+  "fix": "On DSM versions earlier than 7.2.2, activate_v2 loads the shared-folder list in the install and upgrade wizards. Loading, failed requests, and an empty result have distinct states.",
   "validation": {
     "check": "passed",
     "build": "passed",
@@ -41,8 +41,30 @@
       "signed": false
     },
     "render": "passed",
-    "imageLock": "The resolved OCI image metadata matches the previous release.",
-    "wizard": "Checked generated legacy dropdown markup and empty or failed list handling in all nine wizard locales.",
+    "imageLock": "The resolved OCI image metadata and upstream Compose payload are byte-identical to the released baseline.",
+    "wizard": {
+      "hook": "activate_v2",
+      "files": 36,
+      "locales": [
+        "en",
+        "zh-TW",
+        "zh-CN",
+        "ja",
+        "ko",
+        "de",
+        "fr",
+        "es",
+        "it"
+      ],
+      "variants": {
+        "install_legacy": 27,
+        "install_native": 18,
+        "upgrade_legacy": 18,
+        "upgrade_native": 9
+      },
+      "details": "Verified the legacy media combobox query and distinct loading, error, and completed-empty states. The native folder renderer is present in the modern branches."
+    },
+    "changelog": "Nine locale strings match the package manifest, changelog, release notes, SPK metadata, and catalog handoff.",
     "publicScan": {
       "status": "passed",
       "scope": [
@@ -50,34 +72,26 @@
         "decoded SPK members"
       ],
       "sourceFiles": 62,
-      "spkFiles": 119,
+      "spkFiles": 120,
       "externalDenylist": true,
       "npmRegistry": "https://registry.npmjs.org/",
       "reviewedMatches": [
-        "A generated UI filename in historical inspection evidence matched the generic task ID pattern."
+        "One generic task ID pattern match in historical inspect evidence is part of a generated UI bundle filename."
       ]
     },
-    "tests": "Not run for this toolchain-only rebuild.",
+    "tests": "No application tests were changed or run for this toolchain rebuild.",
     "nasInstalls": "Not run.",
     "liveChecks": "Not run."
   },
   "approvalRetention": {
     "status": "unknown",
-    "cliStatus": "required",
-    "cliPermissions": "review-required",
-    "cliReportedRemovedResources": [
-      "/data-share",
-      "/docker-project",
-      "/port-config",
-      "/video-driver",
-      "/web-config"
-    ],
+    "cliPermissions": "unknown",
     "rootPrograms": [],
     "policyChanges": [],
     "byteIdenticalFiles": [
       "conf/resource",
       "conf/privilege"
     ],
-    "reason": "The CLI reports removed DSM resources while the released baseline and new SPK contain byte-identical resource and privilege files. Approval retention on DSM has not been verified."
+    "reason": "Cannot determine whether approval can be retained: a valid, matching baseline SPK and executor inventory are required."
   }
 }

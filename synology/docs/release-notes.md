@@ -1,3 +1,15 @@
+## 12.4-0014
+
+- en: Fix loading of the shared-folder list in the install and upgrade wizards on DSM versions earlier than 7.2.2
+- zh-TW: 修正 DSM 7.2.2 以前版本的安裝與升級精靈無法載入共用資料夾清單的問題
+- zh-CN: 修复 DSM 7.2.2 之前版本的安装和升级向导无法加载共享文件夹列表的问题
+- ja: DSM 7.2.2 より前のバージョンでインストールおよびアップグレードウィザードに共有フォルダー一覧が読み込まれない問題を修正
+- ko: DSM 7.2.2 이전 버전의 설치 및 업그레이드 마법사에서 공유 폴더 목록이 로드되지 않는 문제 수정
+- de: Fehler beim Laden der Liste freigegebener Ordner im Installations- und Upgrade-Assistenten unter DSM-Versionen vor 7.2.2 beheben
+- fr: Corriger le chargement de la liste des dossiers partagés dans les assistants d’installation et de mise à niveau sur les versions de DSM antérieures à 7.2.2
+- es: Corregir la carga de la lista de carpetas compartidas en los asistentes de instalación y actualización en versiones de DSM anteriores a 7.2.2
+- it: Correggere il caricamento dell’elenco delle cartelle condivise nelle procedure guidate di installazione e aggiornamento nelle versioni di DSM precedenti alla 7.2.2
+
 ## 12.4-0009
 
 DSM sign-in callbacks now follow the HTTP or HTTPS origin used to open Jellyfin
